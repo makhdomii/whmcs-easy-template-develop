@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Details - WHMCS Theme Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dev.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Development Navigation -->
+    <nav class="dev-nav">
+        <div class="container">
+            <div class="dev-nav-content">
+                <h3>WHMCS Theme Development</h3>
+                <div class="dev-nav-links">
+                    <a href="index.html">Homepage</a>
+                    <a href="login.html" class="">Login</a>
+                    <a href="register.html" class="">Register</a>
+                    <a href="homepage.html" class="">Homepage</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="services.html" class="">Services</a>
+                    <a href="invoices.html" class="">Invoices</a>
+                    <a href="support.html">Support</a>
+                    <a href="profile.html" class="active">Profile</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="site-main">
+
+
+<div class="container">
+    <div class="page-header">
+        <h1>My Details</h1>
+        <p>Manage your account information and preferences</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Account Information</h3>
+                </div>
+                <div class="card-body">
+                    <form method="post" action="#" class="form-horizontal">
+                        <input type="hidden" name="action" value="details">
+                        
+                        <div class="form-group">
+                            <label for="firstname" class="form-label">First Name</label>
+                            <input type="text" name="firstname" id="firstname" value="" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastname" class="form-label">Last Name</label>
+                            <input type="text" name="lastname" id="lastname" value="" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" name="email" id="email" value="" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phonenumber" class="form-label">Phone Number</label>
+                            <input type="tel" name="phonenumber" id="phonenumber" value="" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="companyname" class="form-label">Company Name</label>
+                            <input type="text" name="companyname" id="companyname" value="" class="form-control">
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Update Details</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Change Password -->
+            <div class="card mt-4">
+                <div class="card-header">
+                    <h3>Change Password</h3>
+                </div>
+                <div class="card-body">
+                    <form method="post" action="#" class="form-horizontal">
+                        <input type="hidden" name="action" value="changepw">
+                        
+                        <div class="form-group">
+                            <label for="currentpw" class="form-label">Current Password</label>
+                            <input type="password" name="currentpw" id="currentpw" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="newpw" class="form-label">New Password</label>
+                            <input type="password" name="newpw" id="newpw" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmpw" class="form-label">Confirm New Password</label>
+                            <input type="password" name="confirmpw" id="confirmpw" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Change Password</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <!-- Account Summary -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Account Summary</h3>
+                </div>
+                <div class="card-body">
+                    <div class="account-summary">
+                        <div class="summary-item">
+                            <span class="summary-label">Client ID:</span>
+                            <span class="summary-value">#</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Member Since:</span>
+                            <span class="summary-value"></span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Last Login:</span>
+                            <span class="summary-value"></span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Status:</span>
+                            <span class="summary-value status-"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Security Settings -->
+            <div class="card mt-4">
+                <div class="card-header">
+                    <h3>Security Settings</h3>
+                </div>
+                <div class="card-body">
+                    <div class="security-settings">
+                        <div class="setting-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Email Notifications
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                Marketing Emails
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                Two-Factor Authentication
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    </main>
+
+    <script src="js/custom.js"></script>
+    <script src="js/dev.js"></script>
+</body>
+</html>

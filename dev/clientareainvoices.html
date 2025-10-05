@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoices - WHMCS Theme Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dev.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Development Navigation -->
+    <nav class="dev-nav">
+        <div class="container">
+            <div class="dev-nav-content">
+                <h3>WHMCS Theme Development</h3>
+                <div class="dev-nav-links">
+                    <a href="index.html">Homepage</a>
+                    <a href="login.html" class="">Login</a>
+                    <a href="register.html" class="">Register</a>
+                    <a href="homepage.html" class="">Homepage</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="services.html" class="">Services</a>
+                    <a href="invoices.html" class="active">Invoices</a>
+                    <a href="support.html">Support</a>
+                    <a href="profile.html" class="">Profile</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="site-main">
+
+
+<div class="container">
+    <div class="page-header">
+        <h1>My Invoices</h1>
+        <p>View and manage your invoices and payments</p>
+    </div>
+
+    
+        <div class="invoices-section">
+            <div class="row">
+                
+            </div>
+        </div>
+    
+        <div class="empty-state">
+            <div class="card">
+                <div class="card-body text-center">
+                    <div class="empty-icon">💰</div>
+                    <h3>No Invoices Found</h3>
+                    <p>You don't have any invoices yet.</p>
+                    <a href="/clientarea.php?action=services" class="btn btn-primary">View Services</a>
+                </div>
+            </div>
+        </div>
+    
+
+    <!-- Invoice Summary -->
+    
+        <div class="invoice-summary mt-4">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">💰</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Due Invoices</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">✅</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Paid Invoices</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">📊</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Overdue</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">💳</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Credit Balance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+    <!-- Payment Methods -->
+    <div class="payment-methods mt-4">
+        <div class="card">
+            <div class="card-header">
+                <h3>Payment Methods</h3>
+            </div>
+            <div class="card-body">
+                <div class="payment-methods-list">
+                    <div class="payment-method">
+                        <div class="method-info">
+                            <span class="method-icon">💳</span>
+                            <div class="method-details">
+                                <h5>Credit Card</h5>
+                                <p>**** **** **** 1234</p>
+                            </div>
+                        </div>
+                        <div class="method-actions">
+                            <a href="#" class="btn btn-outline-primary">Edit</a>
+                            <a href="#" class="btn btn-outline-danger">Remove</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="add-payment-method">
+                    <a href="#" class="btn btn-primary">Add Payment Method</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    </main>
+
+    <script src="js/custom.js"></script>
+    <script src="js/dev.js"></script>
+</body>
+</html>

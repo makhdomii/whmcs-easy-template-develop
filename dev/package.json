@@ -1,0 +1,39 @@
+{
+  "name": "whmcs-theme-development",
+  "version": "1.0.0",
+  "description": "Local development environment for WHMCS theme",
+  "main": "index.html",
+  "scripts": {
+    "start": "browser-sync start --server --files \"**/*.{html,css,js}\" --startPath \"/index.html\" --port 3000 --no-notify",
+    "sync": "node ../auto-sync-all.js",
+    "sync:watch": "node ../universal-template-converter.js --watch",
+    "build": "npm run sync && npm run build:css && npm run build:js",
+    "build:css": "echo 'CSS build completed'",
+    "build:js": "echo 'JS build completed'",
+    "deploy": "npm run build && echo 'Ready for deployment'",
+    "dev": "npm run sync && npm start",
+    "dev:watch": "npm run sync:watch & npm start",
+    "preview": "browser-sync start --server --files \"**/*.{html,css,js}\" --startPath \"/index.html\" --port 8080 --no-notify"
+  },
+  "keywords": [
+    "whmcs",
+    "theme",
+    "development",
+    "preview"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "chokidar-cli": "^3.0.0"
+  }
+}

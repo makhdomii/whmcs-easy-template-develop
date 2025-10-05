@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - WHMCS Theme Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dev.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Development Navigation -->
+    <nav class="dev-nav">
+        <div class="container">
+            <div class="dev-nav-content">
+                <h3>WHMCS Theme Development</h3>
+                <div class="dev-nav-links">
+                    <a href="index.html">Homepage</a>
+                    <a href="login.html" class="">Login</a>
+                    <a href="register.html" class="active">Register</a>
+                    <a href="homepage.html" class="">Homepage</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="services.html" class="">Services</a>
+                    <a href="invoices.html" class="">Invoices</a>
+                    <a href="support.html">Support</a>
+                    <a href="profile.html" class="">Profile</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="site-main">
+
+
+<div class="container">
+    <div class="register-page">
+        <div class="flex justify-center w-full">
+            <div class="w-full max-w-2xl">
+                <div class="card register-card">
+                    <div class="card-header text-center">
+                        <h2>Create Account</h2>
+                        <p>Join us and start managing your services</p>
+                    </div>
+                    <div class="card-body">
+                        
+
+                        <form method="post" action="#" class="register-form">
+                            <input type="hidden" name="action" value="register">
+                            
+                            <div class="grid grid-cols-2 gap-md">
+                                <div class="form-group">
+                                    <label for="firstname" class="form-label">First Name *</label>
+                                    <input type="text" name="firstname" id="firstname" class="form-control" value="" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastname" class="form-label">Last Name *</label>
+                                    <input type="text" name="lastname" id="lastname" class="form-control" value="" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" name="email" id="email" class="form-control" value="" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phonenumber" class="form-label">Phone Number</label>
+                                <input type="tel" name="phonenumber" id="phonenumber" class="form-control" value="">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="companyname" class="form-label">Company Name</label>
+                                <input type="text" name="companyname" id="companyname" class="form-control" value="Your Company">
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="password" class="form-label">Password *</label>
+                                        <input type="password" name="password" id="password" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="password2" class="form-label">Confirm Password *</label>
+                                        <input type="password" name="password2" id="password2" class="form-control" required>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="marketingemails" >
+                                    <span class="checkmark"></span>
+                                    I would like to receive marketing emails
+                                </label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="/terms.php" target="_blank">Terms of Service</a> and <a href="/privacy.php" target="_blank">Privacy Policy</a> *
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Create Account</button>
+                        </form>
+                        
+                        <div class="register-footer">
+                            <p class="text-center mt-3">
+                                Already have an account? 
+                                <a href="/clientarea.php">Login here</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    </main>
+
+    <script src="js/custom.js"></script>
+    <script src="js/dev.js"></script>
+</body>
+</html>

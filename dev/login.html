@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - WHMCS Theme Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dev.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Development Navigation -->
+    <nav class="dev-nav">
+        <div class="container">
+            <div class="dev-nav-content">
+                <h3>WHMCS Theme Development</h3>
+                <div class="dev-nav-links">
+                    <a href="index.html">Homepage</a>
+                    <a href="login.html" class="active">Login</a>
+                    <a href="register.html" class="">Register</a>
+                    <a href="homepage.html" class="">Homepage</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="services.html" class="">Services</a>
+                    <a href="invoices.html" class="">Invoices</a>
+                    <a href="support.html">Support</a>
+                    <a href="profile.html" class="">Profile</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="site-main">
+<div class="container login">
+    <div class="login-page w-full">
+        <div class="flex justify-center">
+            <div class="w-full max-w-md">
+                <div class="card login-card">
+                    <div class="card-header text-center">
+                        <h2>Client Login</h2>
+                        <p>Access your client portal</p>
+                    </div>
+                    <div class="card-body">
+                        
+
+                        
+
+                        <form method="post" action="#" class="login-form">
+                            <input type="hidden" name="action" value="login">
+                            <div class="form-group">
+                                <label for="username" class="form-label">Email Address</label>
+                                <input type="email" name="username" id="username" class="form-control" placeholder="your@email.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="password" class="form-label">Password</label>
+                                <input type="password" name="password" id="password" class="form-control" placeholder="Your password" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="rememberme">
+                                    <span class="checkmark"></span>
+                                    Remember me
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Login</button>
+                        </form>
+                        
+                        <div class="login-footer">
+                            <a href="/pwreset.php" class="text-center block mt-3">Forgot your password?</a>
+                            <a href="/register.php" class="text-center block mt-2">Don't have an account? Register here</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <script src="js/custom.js"></script>
+    <script src="js/dev.js"></script>
+</body>
+</html>

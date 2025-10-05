@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - WHMCS Theme Development</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dev.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Development Navigation -->
+    <nav class="dev-nav">
+        <div class="container">
+            <div class="dev-nav-content">
+                <h3>WHMCS Theme Development</h3>
+                <div class="dev-nav-links">
+                    <a href="index.html">Homepage</a>
+                    <a href="login.html" class="">Login</a>
+                    <a href="register.html" class="">Register</a>
+                    <a href="homepage.html" class="">Homepage</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="services.html" class="active">Services</a>
+                    <a href="invoices.html" class="">Invoices</a>
+                    <a href="support.html">Support</a>
+                    <a href="profile.html" class="">Profile</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="site-main">
+
+
+<div class="container">
+    <div class="page-header">
+        <h1>My Services</h1>
+        <p>Manage your hosting services and domains</p>
+    </div>
+
+    
+        <div class="services-section">
+            <div class="row">
+                
+            </div>
+        </div>
+    
+        <div class="empty-state">
+            <div class="card">
+                <div class="card-body text-center">
+                    <div class="empty-icon">🖥️</div>
+                    <h3>No Services Found</h3>
+                    <p>You don't have any services yet.</p>
+                    <a href="/cart.php" class="btn btn-primary">Order Services</a>
+                </div>
+            </div>
+        </div>
+    
+
+    <!-- Services Summary -->
+    
+        <div class="services-summary mt-4">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">🖥️</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Active Services</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">⏳</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Pending Services</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">🌐</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Active Domains</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="summary-card">
+                        <div class="summary-icon">📅</div>
+                        <div class="summary-content">
+                            <h3></h3>
+                            <p>Due for Renewal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+    <!-- Quick Actions -->
+    <div class="quick-actions-section mt-4">
+        <div class="card">
+            <div class="card-header">
+                <h3>Quick Actions</h3>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="action-item">
+                            <div class="action-icon">🛒</div>
+                            <h4>Order Services</h4>
+                            <p>Browse and order new hosting services and domains.</p>
+                            <a href="/cart.php" class="btn btn-primary">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="action-item">
+                            <div class="action-icon">🔄</div>
+                            <h4>Upgrade Services</h4>
+                            <p>Upgrade your existing services to higher plans.</p>
+                            <a href="/upgrade.php" class="btn btn-outline-primary">Upgrade</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="action-item">
+                            <div class="action-icon">🎫</div>
+                            <h4>Get Support</h4>
+                            <p>Need help with your services? Contact our support team.</p>
+                            <a href="/submitticket.php" class="btn btn-outline-primary">Get Support</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Categories -->
+    <div class="service-categories mt-4">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card category-card">
+                    <div class="card-body">
+                        <div class="category-header">
+                            <div class="category-icon">🖥️</div>
+                            <div class="category-info">
+                                <h4>Hosting Services</h4>
+                                <p>Shared, VPS, and Dedicated hosting</p>
+                            </div>
+                        </div>
+                        <div class="category-stats">
+                            <span class="stat-item">Active: </span>
+                            <span class="stat-item">Pending: </span>
+                        </div>
+                        <a href="/cart.php?gid=1" class="btn btn-outline-primary">View Plans</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card category-card">
+                    <div class="card-body">
+                        <div class="category-header">
+                            <div class="category-icon">🌐</div>
+                            <div class="category-info">
+                                <h4>Domain Services</h4>
+                                <p>Domain registration and management</p>
+                            </div>
+                        </div>
+                        <div class="category-stats">
+                            <span class="stat-item">Active: </span>
+                            <span class="stat-item">Pending: </span>
+                        </div>
+                        <a href="/cart.php?gid=2" class="btn btn-outline-primary">Register Domain</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    </main>
+
+    <script src="js/custom.js"></script>
+    <script src="js/dev.js"></script>
+</body>
+</html>
